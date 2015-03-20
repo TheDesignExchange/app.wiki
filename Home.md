@@ -1,6 +1,6 @@
 Our wiki.
 
-API Calls go here:
+API Calls go here (This isn't live yet):
 
 either send a get request with Accept: application/json header or send a get request to /path/file.json
 
