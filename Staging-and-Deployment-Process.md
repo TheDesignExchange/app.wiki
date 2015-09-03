@@ -11,7 +11,16 @@ We have two sites:
   This site is a sandbox that has an identical set up as production, except its data may be outdated, wrong or missing.
 
 
+## Deployment calendar
+
+- Developers can deploy experimental changes to staging at any time.
+- We will review proposed changes **at the weekly Tuesday meetings**.
+- We will deploy approved changes to production **shortly after each meeting**.
+
+
 ## Overview of deploy process
+
+If you write code, here's what the process looks like:
 
 - Make sure you're working on a branch that's not master.  
   Our convention: `featurename-yourname`. Even if multiple people are working on the feature. The goal is to make one person accountable for each feature.
