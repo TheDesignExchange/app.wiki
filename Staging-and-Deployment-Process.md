@@ -5,9 +5,9 @@ Okay, so you've made a feature of you fixed something. Nice job! Let's make thos
 
 We have two sites:
 
-- Production: [https://thedesignexchange.herokuapp.com/](thedesignexchange.herokuapp.com):  
+- Production: [thedesignexchange.herokuapp.com](https://thedesignexchange.herokuapp.com/)  
   This is the actual site people use.
-- Staging: [https://thedesignexchange-staging.herokuapp.com/](thedesignexchange-staging.herokuapp.com):  
+- Staging: [thedesignexchange-staging.herokuapp.com](https://thedesignexchange-staging.herokuapp.com/)  
   This site is a sandbox that has an identical set up as production, except its data may be outdated, wrong or missing.
 
 
