@@ -1,4 +1,5 @@
-The DesignExchange app is constantly changing. Here's how we submit, review, and deploy changes.
+The DesignExchange app is constantly changing.  
+Here's how we submit, review, and deploy changes.
 
 ## About production and staging
 
