@@ -1,7 +1,7 @@
 This is the wiki for the DesignExchange app. We will put important info on here.
 
-For everyone:  
+**For everyone**  
 [Review and Release Cycle](Review-and-Release-Cycle)
 
-For developers:  
+**For developers**  
 [API](API)
