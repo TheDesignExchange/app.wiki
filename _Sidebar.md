@@ -1,0 +1,1 @@
+[Review and Release Cycle](https://github.com/TheDesignExchange/app/wiki/Review-and-Release-Cycle)
