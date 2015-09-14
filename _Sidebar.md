@@ -1,7 +1,7 @@
 This is the wiki for the DesignExchange app. We will put important info on here.
 
 **For everyone**  
-<a href=https://thedesignexchange.herokuapp.com/ target=_blank>Production App</a>
+<a class=".octicon-pencil" href=https://thedesignexchange.herokuapp.com/ target=_blank>Production App</a>
 &middot;
 <a href=https://thedesignexchange-staging.herokuapp.com/ target=_blank>Staging App</a>  
 [Review and Release Cycle](Review-and-Release-Cycle)  
