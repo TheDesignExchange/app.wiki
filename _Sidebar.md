@@ -1,9 +1,11 @@
 This is the wiki for the DesignExchange app. We will put important info on here.
 
 **For everyone**  
-[Production App](https://thedesignexchange.herokuapp.com/) &middot; [Staging App](https://thedesignexchange-staging.herokuapp.com/)  
+<a href=https://thedesignexchange.herokuapp.com/ target=_blank>Production App</a>
+&middot;
+<a href=https://thedesignexchange-staging.herokuapp.com/ target=_blank>Staging App</a>  
 [Review and Release Cycle](Review-and-Release-Cycle)  
-[Meeting Notes](https://drive.google.com/drive/folders/0B2JpCODNQ51lflhtYUtSaUNTUm5UXzlNck9xQ04zWHV0TjVLR1dnUnZ4TUZnNVZ5VWZFNG8)  
+<a href=https://goo.gl/t8qC6j target=_blank>Meeting Notes</a>  
 
 **For developers**  
 [API](API)  
