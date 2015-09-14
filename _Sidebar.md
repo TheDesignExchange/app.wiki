@@ -10,4 +10,4 @@ This is the wiki for the DesignExchange app. We will put important info on here.
 **For developers**  
 [API](API)  
 
-⁺ external links open in new tab
+⁺external links open in new tab
