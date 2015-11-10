@@ -27,7 +27,7 @@ We operate on a **weekly** release cycle.
 Okay, so you've made a feature of you fixed something. Nice job! Let's make those changes live. Here's what the process looks like:
 
 - **Branch.** Make sure you're working on a branch that's not master. This branch is called "feature branch". Our naming convention for feature branches is `featurename-yourname`. Even if multiple people are working on the feature. The goal is to make one person accountable for each feature.
-- **Test.** Test locally first! If you want to test your branch experimentally on staging, let Jackie or Sean know. We'll allow this between Tuesday and Friday.
+- **Test.** Test locally first! If you want to test your branch experimentally on staging, merge to `staging` and push -- this will automatically deploy to staging.
 - **Pull request.** Open a pull request for merging your branch into `staging` but don't merge yet! Ask Jackie or Sean to review your changes. If it looks good we'll merge into `staging` and deploy `staging` to the staging site.
 - **Review in person.** Present your changes at the Tuesday meeting. Acquire lots of ooohs and aaahs.
 - **Deploy!** Shortly after the meeting, we'll merge `staging` into `master` and deploy `master` to the production site.
