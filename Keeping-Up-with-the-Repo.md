@@ -33,3 +33,7 @@ If you really do want email notifications of every single issue, then you can cl
 
 There is a tab to the right-hand side of this page called Pulse – you can check it every so often to see what's going on with the pull requests and issues:
 https://github.com/TheDesignExchange/app/pulse
+
+---
+
+[#109](https://github.com/TheDesignExchange/app/issues/109) contained an initial version of this document.
