@@ -3,6 +3,7 @@ This page is a work in progress. Some quick notes:
 - If you find yourself saying "and" a lot, maybe split that commit into two?
 - The app should be in a working state before and after each commit.  
   Example: If you are adding in a new feature and have a commit for the backend and a commit for the frontend, the backend commit should be first.
+- Make sure you have meaningful commits and informative commit messages
 
 Wait so I've already committed. Are you asking me to edit my commit?
 
