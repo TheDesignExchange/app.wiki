@@ -9,7 +9,7 @@
     2. `git pull` to update your local repository
     3. `git checkout [your development branch]`
     4. `git reset --hard origin/staging` which will update your development branch with the staging
-    5. Then create a branch off your development branch in this style `[fix or feature]/[feature or fix title]/#[issue number if it exists]`. For example `fix/modal_display_error/#107`. 
+    5. Then create a branch off your development branch in this style `[fix or feature]/[feature or fix title]/#[issue number]`. For example `fix/modal_display_error/#107`. 
 * All of your changes related to that issue should stay on this branch only, if you decide to address another issue, make sure you follow the steps outlined above in order to prevent changes from another issue getting into different branches
 
 Okay, so you've made a feature or you fixed something. Nice job! Let's make those changes live. Here's what the process looks like:
