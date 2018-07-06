@@ -1,11 +1,11 @@
 # Welcome to theDesignExchange Wiki
 
-All of the links below can be found in the sidebar on the right
+All of the links below can be found in the sidebar on the right. Please take the time to read through the documentation. 
 
-## Developers start here
+## Getting Started
 
 If you're new or experienced, please take some time to read through our workflow:
 
-*[Development Guidelines](https://github.com/TheDesignExchange/app/wiki/Development-Guidelines)
+* [Development Guidelines](https://github.com/TheDesignExchange/app/wiki/Development-Guidelines)
 * [Review and Release Cycle:](https://github.com/TheDesignExchange/app/wiki/Review-and-Release-Cycle)(**needs to be updated for summer 2018**)
 * [Commit Guidelines](https://github.com/TheDesignExchange/app/wiki/Commit-Guidelines)
