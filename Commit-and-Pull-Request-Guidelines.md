@@ -12,7 +12,7 @@ Wait so I've already committed. Are you asking me to edit my commit?
   - Commits on `master` -- `master` serves as a permanent history of the app.
   - In general, other people's commits.
 - It's okay to edit commits that you haven't pushed. Just make sure that (1) either your changes are small enough that you don't mind doing them again, or (2) you know how to undo or restore your steps in case something goes wrong.
-- Editing commits is tricky if you haven't done it before but it can be really easy with maybe 5 minutes of guidance. @szhu is here to help!
+- Editing commits is tricky if you haven't done it before but it can be really easy with maybe 5 minutes of guidance
 
 
 Commit message guidelines from the [Git book](https://git-scm.com/book/ch5-2.html):
