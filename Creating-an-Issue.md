@@ -11,7 +11,7 @@ If you think of a cool new feature for the app and have talked about it with the
 
 **Once the feature has been fully implemented and merged, we will close the issue**
 
-## Fixing bugs a new feature
+## Fixing bugs
  
 If you find a bug (whether it is large or small) please follow these steps:
 1. Open a new issue
