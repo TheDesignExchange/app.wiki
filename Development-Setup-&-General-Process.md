@@ -4,6 +4,7 @@
 
 ## Creating features and fixing issues
 * Each feature and independent fix should exist on their own branch
+* Follow the steps regarding creating issues [here](https://github.com/TheDesignExchange/app/wiki/Creating-an-Issue)
 * Since pushes and merges will occur regularly, follow this process to make sure you are up to date when creating a new branch:
     1. `git checkout staging`
     2. `git pull` to update your local repository
