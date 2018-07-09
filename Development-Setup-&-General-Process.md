@@ -20,7 +20,7 @@ Here is our general workflow for processing features and bugs:
 2. Make sure your local repository is updated and create a branch associated with the issue
 3. Make your changes and test them locally ([commit early and often](https://github.com/TheDesignExchange/app/wiki/Commit-Guidelines))
 4. When you are done making changes, you can push your branch like this `git push origin [feature branch name]`. Example: `git push origin fix/modal_display_error/#107`.
-5. You can now open a pull request to merge you branch with `staging`, but don't merge yet! Assign 1-2 developers to review you changes.
+5. You can now open a pull request to merge you branch with `staging`, but don't merge yet! Assign 1-2 developers to review you changes. Follow [these steps](https://github.com/TheDesignExchange/app/wiki/Creating-a-Pull-Request) on making a pull request. 
 6. The changes will then go through a final review during the development meeting, after which we will merge into `staging` and deploy `staging` to the staging site.
 7. The staging site will then be reviewed during the all-hands meeting
     * If minor changes are requested, make the appropriate changes following steps 3 to 5
