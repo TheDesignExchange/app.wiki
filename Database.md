@@ -1,0 +1,1 @@
+**Include information on schemas and how to manage database here once it is figured out**
