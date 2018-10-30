@@ -1,16 +1,10 @@
-## Getting started
-
-* Once you have cloned the repository and set up the environment, you should immediately create a branch called `development_yourfirstname_yourlastname`
-
 ## Creating features and fixing issues
 * Each feature and independent fix should exist on their own branch
 * Follow the steps regarding creating issues [here](https://github.com/TheDesignExchange/app/wiki/Creating-an-Issue)
 * Since pushes and merges will occur regularly, follow this process to make sure you are up to date when creating a new branch:
     1. `git checkout staging`
     2. `git pull` to update your local repository
-    3. `git checkout [your development branch]`
-    4. `git reset --hard origin/staging` which will update your development branch with the staging
-    5. Then create a branch off your development branch following this naming convention: `[fix or feature]/[feature or fix title]/#[issue number]`. For example `fix/modal_display_error/#107`. This kind of branch is called a "feature branch".
+    3. Then create a branch off your development branch following this naming convention: `[fix or feature]/[feature or fix title]/#[issue number]`. For example `fix/modal_display_error/#107`. This kind of branch is called a "feature branch".
 * All of your changes related to that issue should stay on this branch only. If you decide to address another issue, make sure you follow the steps outlined above to create a separate branch in order to prevent changes from another issue getting into different branches
 
 ## Workflow
